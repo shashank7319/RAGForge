@@ -174,7 +174,6 @@ python scripts/benchmark_workload.py
 - [REST API Reference](docs/API_REFERENCE.md) — Complete endpoint schemas, request/response models, and curl examples.
 - [Database Operations Runbook](docs/DATABASE_OPERATIONS.md) — Migrations, connection pooling, backup procedures, and disaster recovery.
 - [Limitations & Scalability Report](docs/LIMITATIONS_AND_SCALABILITY.md) — Honest analysis of current boundaries, bottlenecks, and enterprise scaling path.
-- [Master Phase Progress](PHASE_PROGRESS.md) — Historical milestone tracking across all 10 phases.
 
 ---
 
